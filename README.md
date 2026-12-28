@@ -150,6 +150,10 @@ Outcome
 
 Successfully developed a functional Student Management System using MongoDB, Express.js, React.js and Node.js.
 ## Screenshots
+###1.Student list
+###2.Edit new Student 
+###3.Delete Student Details
+
 <img width="1920" height="1080" alt="Screenshot 2026-12-28 170429" src="https://github.com/user-attachments/assets/f8e1cad3-7178-41c0-9b9a-74837265704f" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-28 170516" src="https://github.com/user-attachments/assets/3a3b3198-2f55-4a2b-a21f-1fa3029ee2d7" />
 <img width="1920" height="1080" alt="Screenshot 2026-12-28 170625" src="https://github.com/user-attachments/assets/6fb114f1-838b-41cf-8ffe-d9903510c580" />
