@@ -2,7 +2,7 @@
 
 A full-stack student directory for adding, viewing, editing, deleting, and searching student records. The React dashboard talks to an Express API, which stores records in MongoDB.
 
-## Features
+## Features 
 
 - **Add students** with a name, email, phone number, and course.
 - **View students** in a searchable directory table.
@@ -126,7 +126,7 @@ There is no automated backend test script configured yet. To manually check the 
 2. Visit `http://localhost:5000/api/students/count` to check the API and database connection.
 3. Use the dashboard to add a student, find them with search, edit their details, and delete them.
    
-Code0 AI Development Experience
+## Code0 AI Development Experience
 
 I used the Code0 VS Code extension during the development of my Student Management System.
 
