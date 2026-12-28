@@ -125,3 +125,27 @@ There is no automated backend test script configured yet. To manually check the 
 1. Visit `http://localhost:5000/api/health` and confirm it returns a healthy status.
 2. Visit `http://localhost:5000/api/students/count` to check the API and database connection.
 3. Use the dashboard to add a student, find them with search, edit their details, and delete them.
+   
+Code0 AI Development Experience
+
+I used the Code0 VS Code extension during the development of my Student Management System.
+
+Development Activities
+
+1. Frontend Development: Used Code0 to assist in developing React components and designing the user interface.
+
+2. Backend Development: Used Code0 to assist in creating Node.js and Express.js APIs for student management operations.
+
+3. Database Integration: Used Code0 to assist with MongoDB connection and student data management.
+
+4. Debugging: Used Code0 to identify and resolve errors during frontend and backend development.
+
+5. Testing: Used Code0 to assist with checking application functionality and API operations.
+
+Independent Verification
+
+I independently tested the application by adding, viewing, updating, searching and deleting student records. I also verified database connectivity and data persistence after refreshing the application.
+
+Outcome
+
+Successfully developed a functional Student Management System using MongoDB, Express.js, React.js and Node.js.
