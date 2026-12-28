@@ -150,9 +150,10 @@ Outcome
 
 Successfully developed a functional Student Management System using MongoDB, Express.js, React.js and Node.js.
 ## Screenshots
-<img width="1920" height="1080" alt="Screenshot 2026-12-28 170429" src="https://github.com/user-attachments/assets/b94a1213-e511-42e9-97ef-f9f54f420399" />
-<img width="1920" height="1080" alt="Screenshot 2026-02-14 222756" src="https://github.com/user-attachments/assets/77255c12-2c34-4920-b23f-4d89ed30bb77" />
-<img width="1920" height="1080" alt="Screenshot 2026-02-14 222131" src="https://github.com/user-attachments/assets/b3bad00e-fb48-4805-a654-cc51fcd0f951" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-28 170625" src="https://github.com/user-attachments/assets/047edcf4-5840-451e-80ce-5fb9f0523bbe" />
-<img width="1920" height="1080" alt="Screenshot 2026-12-28 170516" src="https://github.com/user-attachments/assets/4c96e14b-4c62-427f-b946-8aa6eb15cbc3" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-28 170429" src="https://github.com/user-attachments/assets/f8e1cad3-7178-41c0-9b9a-74837265704f" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-28 170516" src="https://github.com/user-attachments/assets/3a3b3198-2f55-4a2b-a21f-1fa3029ee2d7" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-28 170625" src="https://github.com/user-attachments/assets/6fb114f1-838b-41cf-8ffe-d9903510c580" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-28 170640" src="https://github.com/user-attachments/assets/6aec8389-0a8f-4966-af11-5058c8f56810" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-28 170703" src="https://github.com/user-attachments/assets/a2deeea0-80c6-40a2-b1b0-65851b0223a3" />
+
 
